@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using Unity.VisualScripting;
 
 [RequireComponent(typeof(PlayerInputHandler), typeof(Rigidbody2D))]
-public class PlayerController : Character
+public class Player : Character
 {
 
     // Side-quest variables left-over/not-included in lesson
@@ -39,10 +39,6 @@ public class PlayerController : Character
 
     void FixedUpdate()
     {
-        if(IsDead)
-        {
-            return;
-        }
 
         // Handle movement
         HandleMovement();
